@@ -45,10 +45,11 @@ spring:
     model:
       chat: none
     openai:
-      api-key: ""
+      base-url: https://generativelanguage.googleapis.com/v1beta/openai
+      api-key: "%%SECRET:GEMINI_API_KEY%%"
       chat:
         options:
-          model: gpt-5.6-luna
+          model: gemini-3.5-flash-lite
 log:
   level:
     root: INFO
@@ -81,12 +82,12 @@ management:
       application: catalog-service
 app:
   enrichment:
+    # Enable on ONE instance only: the worker has no distributed lock.
     enabled: false
     dry-run: false
-    batch-size: 50
-    max-retries: 2
+    batch-size: 10
     prompt-version: 1
-    model: gpt-5.6-luna
+    model: gemini-3.5-flash-lite
     interval-ms: 300000
     initial-delay-ms: 60000
   kafka:

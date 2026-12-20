@@ -114,7 +114,7 @@ jobs:
       SECRET_SCHEMA_REGISTRY_URL: ${{ inputs.environment == 'production' && secrets.SCHEMA_REGISTRY_URL_PRD || secrets.SCHEMA_REGISTRY_URL_HPR }}
       SECRET_SCHEMA_REGISTRY_USERNAME: ${{ inputs.environment == 'production' && secrets.SCHEMA_REGISTRY_USERNAME_PRD || secrets.SCHEMA_REGISTRY_USERNAME_HPR }}
       SECRET_SCHEMA_REGISTRY_PASSWORD: ${{ inputs.environment == 'production' && secrets.SCHEMA_REGISTRY_PASSWORD_PRD || secrets.SCHEMA_REGISTRY_PASSWORD_HPR }}
-      SECRET_OPENAI_API_KEY: ${{secrets.OPENAI_API_KEY}}
+      SECRET_GEMINI_API_KEY: ${{ inputs.environment == 'production' && secrets.GEMINI_API_KEY_PRD || secrets.GEMINI_API_KEY_HPR }}
 
     steps:
       - name: Checkout
