@@ -101,6 +101,7 @@ app:
     topic:
       events: "%%SECRET:KAFKA_EVENTS_TOPIC%%"
       events-dlt: "%%SECRET:KAFKA_EVENTS_DLT_TOPIC%%"
+      ingestion-runs: citypulse.ingestion-runs.v1
 
     consumer:
       group-id: "%%SECRET:KAFKA_CONSUMER_GROUP_ID%%"
