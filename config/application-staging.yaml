@@ -80,8 +80,6 @@ management:
     tags:
       application: catalog-service
 app:
-  admin:
-    token: "%%SECRET:ADMIN_API_TOKEN%%"
   enrichment:
     enabled: false
     dry-run: false
