@@ -4,8 +4,8 @@
 # placeholders until the first release runs — do not edit them by hand.
 environment: staging
 image:
-  tag: v1.0.8
-  digest: "sha256:4bfb52596690e48bb582c7404447d32839946cd198c5c3fb9aad0bbdc669034d"
+  tag: v1.1.0
+  digest: "sha256:ef5eff42d3bc090ef168d6eae544c25270a5fad184067235101b88efaa4a0592"
 source:
   repository: mustapha-smail-org/catalog-service
-  commit: "6655d43a41418fa65736f1dbea85acaa3ff941e0"
+  commit: "8201bcfbf9c7ef913d493482f499190285796d2b"
