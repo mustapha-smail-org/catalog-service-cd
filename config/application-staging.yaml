@@ -43,7 +43,7 @@ spring:
     locations: classpath:db/migration
   ai:
     model:
-      chat: none
+      chat: openai
     openai:
       base-url: https://generativelanguage.googleapis.com/v1beta/openai
       api-key: "%%SECRET:GEMINI_API_KEY%%"
