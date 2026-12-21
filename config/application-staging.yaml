@@ -83,7 +83,7 @@ management:
 app:
   enrichment:
     # Enable on ONE instance only: the worker has no distributed lock.
-    enabled: false
+    enabled: true
     dry-run: false
     batch-size: 10
     prompt-version: 1
